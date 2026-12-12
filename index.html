@@ -221,6 +221,7 @@ var SITE = {
 };
 
 </script>
+<!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1099153663194564'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1099153663194564&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code -->
 </head>
 <body>
 <div id="top-bar"></div>
@@ -479,6 +480,7 @@ function msg(text, err, link) {
 function addToCart() {
   if (!state.size) { msg("Please choose a size first.", true); return false; }
   Cart.add(p.id, state.size, state.qty);
+  try { fbq('track', 'AddToCart', { content_name: p.name, content_ids: [String(p.id)], content_type: 'product', value: p.price * state.qty, currency: 'INR' }); } catch (e) {}
   return true;
 }
 
@@ -589,6 +591,7 @@ if (!items.length || !a.name) {
   payBtn.onclick = function () {
     msg.textContent = "";
     var o = orderBase();
+    try { fbq('track', 'InitiateCheckout', { content_ids: items.map(function (i) { return String(i.id); }), content_type: 'product', num_items: items.reduce(function (n, i) { return n + i.qty; }, 0), value: total, currency: 'INR' }); } catch (e) {}
     if (!SITE.razorpayKeyId) { msg.textContent = "Online payment is not available right now. Please try again later."; return; }
     payBtn.disabled = true; payBtn.textContent = "Opening payment...";
     var s = document.createElement("script"); s.src = "https://checkout.razorpay.com/v1/checkout.js";
@@ -599,7 +602,7 @@ if (!items.length || !a.name) {
         prefill: { name: a.name, contact: a.phone, email: a.email || "" },
         notes: { site: "taswara.in", offer: "New Year Buy2Get1", order: o.id, address: addrLines(a), items: o.items.map(function (i) { return i.name + " " + i.size + " x" + i.qty; }).join("; ") },
         theme: { color: "#3F5A2E" },
-        handler: function (r) { o.payment = "Paid online"; o.paymentId = r.razorpay_payment_id; done(o); },
+        handler: function (r) { o.payment = "Paid online"; o.paymentId = r.razorpay_payment_id; try { fbq('track', 'Purchase', { content_ids: items.map(function (i) { return String(i.id); }), content_type: 'product', value: total, currency: 'INR' }); } catch (e) {} done(o); },
         modal: { ondismiss: function () { payBtn.disabled = false; label(); } }
       });
       rz.on("payment.failed", function () { payBtn.disabled = false; label(); msg.textContent = "Payment failed. No money was taken, please try again."; });
