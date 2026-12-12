@@ -27,6 +27,9 @@ button{font:inherit}
 .muted{color:var(--muted);font-size:13px}
 [hidden]{display:none!important}
 
+.ny-strip{background:#1c1c1c;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px;padding:14px 16px;text-align:center;font-size:15px}
+.ny-strip b{letter-spacing:2px;color:#f2c14e}
+.ny-strip a{background:#f2c14e;color:#1c1c1c;padding:8px 18px;border-radius:3px;font-weight:600;text-decoration:none}
 #top-bar{background:var(--accent);color:var(--accent-fg);padding:10px 16px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 32px;font-size:13px;font-weight:500;text-align:center}
 #site-header{background:var(--surface);border-bottom:1px solid var(--line)}
 .header-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
@@ -214,7 +217,7 @@ var SITE = {
   address: "Shop No. 89, Kalwar Rd, Tirupati Vihar, Govindpura, Jhotwara, Jaipur, Rajasthan 302044",
   whatsapp: "917986590704",   // digits only, with country code. Orders are sent to this WhatsApp number.
   hours: "10:00 AM to 7:00 PM",
-  razorpayKeyId: ""     // paste your Razorpay Key ID here (rzp_test_... first). NEVER paste the Key Secret.
+  razorpayKeyId: "rzp_live_U71bnZnhSO6xf7"     // Razorpay Key ID only. NEVER paste the Key Secret.
 };
 
 </script>
@@ -239,57 +242,57 @@ var COLLECTIONS = {
 
 /* Prices, ratings and review counts below are DEMO values. Replace them with your real ones. */
 var PRODUCTS = [
-  { id: "ruby-maroon", c: "anarkali", name: "Ruby Maroon Embellished Anarkali Suit Set for Women", colour: "Ruby Maroon", price: 2399, mrp: 3499, rating: 4.8, reviews: 120,
+  { id: "ruby-maroon", c: "anarkali", name: "Ruby Maroon Embellished Anarkali Suit Set for Women", colour: "Ruby Maroon", price: 679, mrp: 1149, rating: 4.8, reviews: 120,
     images: ["ruby-1","ruby-2","ruby-3","ruby-4","ruby-5"], inc: "Anarkali kurta and dupatta", work: "Gold bead and motif embellishment",
     about: "A flowing ruby maroon anarkali in soft georgette with gold bead trim along the neckline and a matching dupatta. Full sleeves, a deep scoop back with tasselled ties, and small gold motifs through the bodice. Made for weddings, festive evenings and family functions." },
-  { id: "emerald-green", c: "anarkali", name: "Emerald Green Pearl-Trimmed Anarkali Suit Set for Women", colour: "Emerald Green", price: 2299, mrp: 3199, rating: 4.7, reviews: 98,
+  { id: "emerald-green", c: "anarkali", name: "Emerald Green Pearl-Trimmed Anarkali Suit Set for Women", colour: "Emerald Green", price: 659, mrp: 1099, rating: 4.7, reviews: 98,
     images: ["emerald-1","emerald-2","emerald-3","emerald-4","emerald-5"], inc: "Anarkali kurta and dupatta", work: "Pearl and gold lace embellishment",
     about: "A flowing emerald green anarkali in soft georgette with a gold and pearl trimmed scoop neckline and a matching dupatta edged in pearl lace. Full sleeves, a keyhole back and small pearl accents through the bodice. Made for weddings, festive evenings and family functions." },
-  { id: "midnight-black", c: "anarkali", name: "Midnight Black Embellished Anarkali Suit Set for Women", colour: "Midnight Black", price: 2399, mrp: 3499, rating: 4.8, reviews: 98,
+  { id: "midnight-black", c: "anarkali", name: "Midnight Black Embellished Anarkali Suit Set for Women", colour: "Midnight Black", price: 679, mrp: 1149, rating: 4.8, reviews: 98,
     images: ["black-1","black-2","black-3","black-4","black-5"], inc: "Anarkali kurta and dupatta", work: "Gold floral embroidery and sequins",
     about: "A flowing midnight black anarkali in soft georgette with gold floral embroidery along a scoop neckline and a matching sequinned dupatta. Sheer full sleeves, a deep scoop back with gold tassel ties and small gold motifs through the bodice." },
-  { id: "chocolate-brown", c: "anarkali", name: "Chocolate Brown Embellished Anarkali Suit Set for Women", colour: "Chocolate Brown", price: 2399, mrp: 3499, rating: 4.7, reviews: 86,
+  { id: "chocolate-brown", c: "anarkali", name: "Chocolate Brown Embellished Anarkali Suit Set for Women", colour: "Chocolate Brown", price: 679, mrp: 1149, rating: 4.7, reviews: 86,
     images: ["brown-1","brown-2","brown-3","brown-4"], inc: "Anarkali kurta and dupatta", work: "Gold bead neckline and lace-trimmed dupatta",
     about: "A full-flare chocolate brown anarkali in soft georgette with gold bead detail along the scoop neckline and a matching dupatta with gold zigzag lace. Sheer full sleeves, a sheer waist panel and a criss-cross lace-up back with tassels." },
-  { id: "champagne-gold", c: "anarkali", name: "Champagne Gold Embellished Anarkali Suit Set for Women", colour: "Champagne Gold", price: 2499, mrp: 3699, rating: 4.8, reviews: 39,
+  { id: "champagne-gold", c: "anarkali", name: "Champagne Gold Embellished Anarkali Suit Set for Women", colour: "Champagne Gold", price: 689, mrp: 1149, rating: 4.8, reviews: 39,
     images: ["champagne-1","champagne-2","champagne-3","champagne-4"], inc: "Anarkali kurta and dupatta", work: "Embellished V-neck and sequin-trimmed dupatta",
     about: "A full-flare champagne gold anarkali in a soft crushed shimmer fabric with an embellished V-neckline and sleeves with beaded cuffs. Comes with a matching net dupatta with sequin lace border. Made for weddings, receptions and festive evenings." },
-  { id: "sunshine-yellow", c: "anarkali", name: "Sunshine Yellow Embellished Anarkali Suit Set for Women", colour: "Sunshine Yellow", price: 2399, mrp: 3499, rating: 4.8, reviews: 52,
+  { id: "sunshine-yellow", c: "anarkali", name: "Sunshine Yellow Embellished Anarkali Suit Set for Women", colour: "Sunshine Yellow", price: 679, mrp: 1149, rating: 4.8, reviews: 52,
     images: ["sunshine-1","sunshine-2","sunshine-3","sunshine-4"], inc: "Anarkali kurta, pants and dupatta", work: "Bead-embellished scoop neckline and lace-trimmed dupatta",
     about: "A full-flare sunshine yellow georgette anarkali with a bead-embellished scoop neckline, gathered cuffs and scattered stone detail, with matching pants and a lace-trimmed dupatta. Made for haldi, mehndi and festive celebrations." },
-  { id: "black-georgette", c: "anarkali", name: "Black Georgette Anarkali Suit Set for Women", colour: "Black", price: 2199, mrp: 3299, rating: 4.8, reviews: 44,
+  { id: "black-georgette", c: "anarkali", name: "Black Georgette Anarkali Suit Set for Women", colour: "Black", price: 649, mrp: 1099, rating: 4.8, reviews: 44,
     images: ["blackg-1","blackg-2","blackg-3"], inc: "Anarkali kurta and dupatta", work: "Plunging neckline with sheer sleeves and tie-up back",
     about: "A flowing black georgette anarkali with a V-neckline, sheer net sleeves with fitted cuffs, a gathered flare and a tie-up open back. Comes with a matching sheer dupatta. Made for evening parties, receptions and festive nights." },
-  { id: "turquoise-blue", c: "anarkali", name: "Turquoise Blue Embellished Anarkali Suit Set for Women", colour: "Turquoise Blue", price: 2299, mrp: 3399, rating: 4.8, reviews: 47,
+  { id: "turquoise-blue", c: "anarkali", name: "Turquoise Blue Embellished Anarkali Suit Set for Women", colour: "Turquoise Blue", price: 659, mrp: 1099, rating: 4.8, reviews: 47,
     images: ["turq-1","turq-2","turq-3","turq-4"], inc: "Anarkali kurta, pants and dupatta", work: "Gold embellished neckline and pearl-trimmed dupatta",
     about: "A turquoise blue georgette anarkali with a scoop neckline in gold embellishment, full sleeves and scattered bead detail, with matching pants and a dupatta trimmed with pearl drops. Made for festive days, family functions and celebrations." },
 
-  { id: "wine-maroon-kurta", c: "kurta", name: "Wine Maroon Kurta Set with Palazzo and Dupatta for Women", colour: "Wine Maroon", price: 1599, mrp: 2799, rating: 4.7, reviews: 64,
+  { id: "wine-maroon-kurta", c: "kurta", name: "Wine Maroon Kurta Set with Palazzo and Dupatta for Women", colour: "Wine Maroon", price: 569, mrp: 949, rating: 4.7, reviews: 64,
     images: ["wine-1","wine-2","wine-3","wine-4"], inc: "Kurta, palazzo and dupatta", work: "Plain, with notched neckline",
     about: "A relaxed wine maroon kurta with a notched neckline and flared sleeves, paired with wide-leg palazzo pants and a sheer matching dupatta. Soft, lightweight fabric for everyday wear, festive visits and family functions." },
-  { id: "mustard-floral-kurta", c: "kurta", name: "Mustard Yellow Floral Print Kurta Set with Pant and Dupatta for Women", colour: "Mustard Yellow", price: 1299, mrp: 2199, rating: 4.8, reviews: 58,
+  { id: "mustard-floral-kurta", c: "kurta", name: "Mustard Yellow Floral Print Kurta Set with Pant and Dupatta for Women", colour: "Mustard Yellow", price: 519, mrp: 849, rating: 4.8, reviews: 58,
     images: ["mustard-1","mustard-2","mustard-3","mustard-4","mustard-5","mustard-6"], inc: "Strappy kurta, pants and dupatta", work: "Floral print with tassel tie shoulder straps",
     about: "A mustard yellow kurta set with a floral print in red and grey, tassel tie-up shoulder straps, matching printed pants and a bordered dupatta. Light, breathable fabric for summer days, haldi and mehndi functions and casual festive wear." },
-  { id: "navy-block-print-kurta", c: "kurta", name: "Navy Blue Block Print Kurta Set with Palazzo and Dupatta for Women", colour: "Navy Blue", price: 1399, mrp: 2399, rating: 4.7, reviews: 47,
+  { id: "navy-block-print-kurta", c: "kurta", name: "Navy Blue Block Print Kurta Set with Palazzo and Dupatta for Women", colour: "Navy Blue", price: 539, mrp: 899, rating: 4.7, reviews: 47,
     images: ["navy-1","navy-2","navy-3"], inc: "Sleeveless kurta, palazzo and dupatta", work: "Hand block style print with chevron palazzo",
     about: "A navy blue sleeveless kurta in a block style print with a square neckline, paired with chevron print palazzo pants and a printed dupatta. Easy to wear for everyday outings, office and festive visits." },
-  { id: "black-cotton-kurta", c: "kurta", name: "Black Cotton Kurta Set with Salwar for Women", colour: "Black", price: 1399, mrp: 2299, rating: 4.7, reviews: 38,
+  { id: "black-cotton-kurta", c: "kurta", name: "Black Cotton Kurta Set with Salwar for Women", colour: "Black", price: 539, mrp: 899, rating: 4.7, reviews: 38,
     images: ["blkset-1","blkset-2","blkset-3","blkset-4"], inc: "Kurta and salwar", work: "Notched neckline with button detail and bell sleeves",
     about: "A black cotton kurta with a notched neckline, button detail and flared bell sleeves, paired with a relaxed salwar. Comfortable for everyday wear, festive visits and family functions." },
 
-  { id: "rose-pink-coord", c: "coord", name: "Rose Pink Floral Print Co-ord Set for Women", colour: "Rose Pink", price: 1499, mrp: 2499, rating: 4.8, reviews: 72,
+  { id: "rose-pink-coord", c: "coord", name: "Rose Pink Floral Print Co-ord Set for Women", colour: "Rose Pink", price: 549, mrp: 899, rating: 4.8, reviews: 72,
     images: ["pinkco-1","pinkco-2","pinkco-3","pinkco-4","pinkco-5","pinkco-6"], inc: "Shirt and trousers", work: "Large white floral print",
     about: "A rose pink co-ord set with a notch-collar shirt and flared trousers, covered in large white floral prints. Buttoned front, gathered three-quarter sleeves and a relaxed fit. Easy to wear for brunches, travel and casual days out." },
-  { id: "ivory-gold-coord", c: "coord", name: "Ivory Gold Floral Print Co-ord Set for Women", colour: "Ivory and Gold", price: 1699, mrp: 2799, rating: 4.7, reviews: 55,
+  { id: "ivory-gold-coord", c: "coord", name: "Ivory Gold Floral Print Co-ord Set for Women", colour: "Ivory and Gold", price: 579, mrp: 949, rating: 4.7, reviews: 55,
     images: ["ivoryco-1","ivoryco-2","ivoryco-3","ivoryco-4"], inc: "Shirt and trousers", work: "Gold floral and leaf print",
     about: "An ivory co-ord set with a collared shirt and straight trousers, printed with golden floral and leaf motifs. Full sleeves with buttoned cuffs and a clean, easy fit. Made for work lunches, day outings and festive casuals." },
-  { id: "black-geometric-coord", c: "coord", name: "Black Geometric Print Co-ord Set for Women", colour: "Black and White", price: 1399, mrp: 2299, rating: 4.6, reviews: 61,
+  { id: "black-geometric-coord", c: "coord", name: "Black Geometric Print Co-ord Set for Women", colour: "Black and White", price: 539, mrp: 899, rating: 4.6, reviews: 61,
     images: ["blackco-1","blackco-2","blackco-3","blackco-4","blackco-5","blackco-6"], inc: "Sleeveless top and trousers", work: "White geometric print with bordered hem",
     about: "A black sleeveless crop top and wide-leg trousers with a white geometric print and a bordered hem. Light, breezy and easy to style with silver jewellery. Made for summer outings, travel and festive casuals." },
-  { id: "red-halter-top", c: "coord", name: "Red Block Print Halter Top with White Palazzo for Women", colour: "Red and White", price: 1199, mrp: 1999, rating: 4.7, reviews: 36,
+  { id: "red-halter-top", c: "coord", name: "Red Block Print Halter Top with White Palazzo for Women", colour: "Red and White", price: 509, mrp: 849, rating: 4.7, reviews: 36,
     images: ["redtop-1","redtop-2","redtop-3","redtop-4"], inc: "Halter top and palazzo", work: "Floral block print with lace-up back",
     about: "A red halter top with a small floral block print, a V-neckline and a lace-up back, paired with relaxed white wide-leg palazzo pants. Light and breezy for summer outings, travel and casual days." },
-  { id: "pink-paisley-top", c: "coord", name: "Pink Paisley Print Top with White Palazzo for Women", colour: "Pink Paisley", price: 1199, mrp: 1999, rating: 4.8, reviews: 41,
+  { id: "pink-paisley-top", c: "coord", name: "Pink Paisley Print Top with White Palazzo for Women", colour: "Pink Paisley", price: 509, mrp: 849, rating: 4.8, reviews: 41,
     images: ["paisley-1","paisley-2","paisley-3","paisley-4"], inc: "Strappy top and palazzo", work: "Paisley print with lace trim and keyhole neck",
     about: "A bright pink paisley print top with thin straps, a keyhole neckline and a pom-pom lace trim, paired with white wide-leg palazzo pants. A cheerful set for brunches, vacations and festive casuals." }
 ];
@@ -322,7 +325,16 @@ var Cart = {
   count: function () { var n = 0, it = this.read(); for (var i = 0; i < it.length; i++) n += it[i].qty; return n; },
   clear: function () { this.write([]); }
 };
-function totalOf(items) { var t = 0; items.forEach(function (it) { var p = byId(it.id); if (p) t += p.price * it.qty; }); return t; }
+function grossOf(items) { var t = 0; items.forEach(function (it) { var p = byId(it.id); if (p) t += p.price * it.qty; }); return t; }
+/* New Year offer: Buy 2 Get 1 Free. In every group of 3 items, the cheapest one is free. */
+function offerOff(items) {
+  var u = []; items.forEach(function (it) { var p = byId(it.id); if (p) for (var i = 0; i < it.qty; i++) u.push(p.price); });
+  u.sort(function (a, b) { return b - a; });
+  var off = 0; for (var k = 2; k < u.length; k += 3) off += u[k];
+  return off;
+}
+function totalOf(items) { return grossOf(items) - offerOff(items); }
+function offerRow(items) { var o = offerOff(items); return o > 0 ? '<div class="sum-row" style="color:#2e7d32"><span>New Year offer (Buy 2 Get 1 Free)</span><span>-' + rs(o) + '</span></div>' : ''; }
 
 /* Checkout: "Buy it now" uses only that item; otherwise the whole cart. */
 var Checkout = {
@@ -337,7 +349,7 @@ var Checkout = {
 function addrLines(a) { return [a.house, a.area, a.landmark, [a.city, a.state, a.pin].filter(Boolean).join(", ")].filter(Boolean).join(", "); }
 function orderText(o) {
   var lines = o.items.map(function (it) { return "- " + it.name + " | Size " + it.size + " | Qty " + it.qty + " | " + rs(it.amount); });
-  return "New order " + o.id + "\n" + lines.join("\n") + "\nTotal: " + rs(o.total) + "\nPayment: " + o.payment +
+  return "New order " + o.id + "\n" + lines.join("\n") + (o.offer ? "\nNew Year offer (Buy 2 Get 1 Free): -" + rs(o.offer) : "") + "\nTotal: " + rs(o.total) + "\nPayment: " + o.payment +
     (o.paymentId ? " (" + o.paymentId + ")" : "") + "\n\nName: " + o.addr.name + "\nPhone: " + o.addr.phone + (o.addr.email ? "\nEmail: " + o.addr.email : "") + "\nAddress: " + addrLines(o.addr);
 }
 function waLink(text) { return "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text); }
@@ -349,7 +361,7 @@ function updateCount() {
 
 function chrome(active) {
   var top = document.getElementById("top-bar");
-  if (top) top.innerHTML = '<span>Beware of scam calls. We never ask for payment over the phone.</span><span>Free shipping on prepaid orders</span><span>Easy exchange</span>';
+  if (top) top.innerHTML = '<span>NEW YEAR SALE: Buy 2 Get 1 FREE, applied automatically</span><span>Free shipping on prepaid orders</span><span>Easy exchange</span>';
   var nav = [["home", "#/", "Home"], ["anarkali", COLLECTIONS.anarkali.file, "Anarkali Suits"], ["kurta", COLLECTIONS.kurta.file, "Kurta Sets"], ["coord", COLLECTIONS.coord.file, "Co-ord Sets"], ["policies", "#/policies", "Easy Exchange"], ["track", "#/track", "Track Your Order"], ["contact", "#/contact", "Contact"]];
   var h = document.getElementById("site-header");
   if (h) h.innerHTML = '<div class="wrap header-row"><a class="logo" href="#/">' + esc(SITE.name) + '</a><nav aria-label="Main" class="nav">' +
@@ -378,14 +390,14 @@ function stepsBar(n) {
 function summaryHtml(items) {
   var rows = items.map(function (it) { var p = byId(it.id); return '<div class="mini"><img src="' + img(p.images[0]) + '" alt=""><div><b>' + esc(p.name) + '</b><span class="muted">Size ' + esc(it.size) + ' &middot; Qty ' + it.qty + '</span></div><span>' + rs(p.price * it.qty) + '</span></div>'; }).join("");
   var t = totalOf(items);
-  return '<aside class="summary"><h2>Order summary</h2>' + rows + '<div class="sum-row"><span>Subtotal</span><span>' + rs(t) + '</span></div><div class="sum-row"><span>Shipping</span><span>Free</span></div><div class="sum-row total"><span>Total</span><span>' + rs(t) + '</span></div></aside>';
+  return '<aside class="summary"><h2>Order summary</h2>' + rows + '<div class="sum-row"><span>Subtotal</span><span>' + rs(grossOf(items)) + '</span></div>' + offerRow(items) + '<div class="sum-row"><span>Shipping</span><span>Free</span></div><div class="sum-row total"><span>Total</span><span>' + rs(t) + '</span></div></aside>';
 }
 
 
 /* ---------------- router (one file, many pages) ---------------- */
 var ROUTE = { name: "home", arg: "" };
 var PAGES = {
-  "home": { title: "Taswara | Women's Ethnic Wear", html: "<main>\n  <a class=\"banner\" href=\"#/home/loved\"><img src=\"images/banner-wear-the-moment.jpg\" alt=\"Two women in a red and a light blue kurta set standing back to back under a tree, with the words Wear the moment\"></a>\n  <section class=\"section wrap\" id=\"loved\">\n    <div class=\"head-row\" style=\"margin:0 0 28px\"><h2 style=\"margin:0\">The Most Loved</h2><a class=\"btn ghost\" href=\"#/collection/anarkali\">View all anarkali suits</a></div>\n    <div class=\"grid\" id=\"grid-anarkali\"></div>\n  </section>\n  <section class=\"section wrap\" id=\"newrow\">\n    <div class=\"head-row\" style=\"margin:0 0 28px\"><h2 style=\"margin:0\">Kurta and Co-ord Sets</h2><a class=\"btn ghost\" href=\"#/collection/coord\">View co-ord sets</a></div>\n    <div class=\"grid\" id=\"grid-other\"></div>\n  </section>\n  <section class=\"story wrap\">\n    <img src=\"images/about.jpg\" alt=\"A woman in a red dress sitting on a picnic blanket in a park\" loading=\"lazy\">\n    <div>\n      <span class=\"eyebrow\">About us</span>\n      <h2>Designed to be worn, remembered and loved</h2>\n      <p>Add your brand story here: when you started, who stitches your clothes, and what makes your fabrics and fits different.</p>\n      <a class=\"btn ghost\" href=\"#/about\">About us</a>\n    </div>\n  </section>\n  <section class=\"cats\" id=\"categories\">\n    <div class=\"wrap\">\n      <h2 style=\"font-size:36px;margin:0 0 28px\">Explore by Category</h2>\n      <div class=\"grid photo\" id=\"cat-grid\"></div>\n    </div>\n  </section>\n  <a class=\"banner\" href=\"#/collection/coord\"><img src=\"images/banner-chic-stories.jpg\" alt=\"A woman in a yellow printed top reading on a picnic blanket, with the words Chic stories\" loading=\"lazy\"></a>\n  <div class=\"values\"><div class=\"wrap grid\">\n    <div><b>Easy exchange</b><span>Size not right? Exchange it with us.</span></div>\n    <div><b>Free shipping</b><span>On every prepaid order, across India.</span></div>\n    <div><b>Careful stitching</b><span>Every piece is checked before it ships.</span></div>\n    <div><b>Support 10 to 7</b><span>Call or message us during shop hours.</span></div>\n  </div></div>\n  <section class=\"section wrap\" id=\"faq\">\n    <h2>Questions we get often</h2>\n    <div class=\"faq\">\n      <div><h3>What types of ethnic wear do you sell?</h3><p>Anarkali suit sets, kurta sets and co-ord sets, with new styles added regularly.</p></div>\n      <div><h3>When can I wear an anarkali suit?</h3><p>At festivals, weddings, family functions and any other traditional occasion.</p></div>\n      <div><h3>How do I choose my size?</h3><p>Pick the size on the product page. If it does not fit, you can exchange it.</p></div>\n      <div><h3>How do I pay?</h3><p>Pay online by UPI, card or netbanking, or choose cash on delivery. Prepaid orders ship free.</p></div>\n    </div>\n  </section>\n  <section class=\"news\">\n    <div class=\"wrap\">\n      <div><h2>Get first access to offers</h2><p>Join the newsletter for new arrivals and member discounts.</p></div>\n      <form id=\"news-form\"><label for=\"email\" style=\"position:absolute;left:-9999px\">Email address</label><input id=\"email\" type=\"email\" placeholder=\"Enter your email address\" required><button class=\"btn\" type=\"submit\">Subscribe</button></form>\n    </div>\n    <div class=\"wrap\"><p class=\"msg\" id=\"news-msg\" role=\"status\" style=\"margin-top:10px\"></p></div>\n  </section>\n</main>", run: function () {
+  "home": { title: "Taswara | Women's Ethnic Wear", html: "<main>\n  <div class=\"ny-strip\"><b>NEW YEAR SALE</b><span>Buy 2 Get 1 FREE on every order. Add 3 pieces to your bag and the lowest priced one is free.</span><a href=\"#/home/loved\">Shop now</a></div>\n  <a class=\"banner\" href=\"#/home/loved\"><img src=\"images/banner-wear-the-moment.jpg\" alt=\"Two women in a red and a light blue kurta set standing back to back under a tree, with the words Wear the moment\"></a>\n  <section class=\"section wrap\" id=\"loved\">\n    <div class=\"head-row\" style=\"margin:0 0 28px\"><h2 style=\"margin:0\">The Most Loved</h2><a class=\"btn ghost\" href=\"#/collection/anarkali\">View all anarkali suits</a></div>\n    <div class=\"grid\" id=\"grid-anarkali\"></div>\n  </section>\n  <section class=\"section wrap\" id=\"newrow\">\n    <div class=\"head-row\" style=\"margin:0 0 28px\"><h2 style=\"margin:0\">Kurta and Co-ord Sets</h2><a class=\"btn ghost\" href=\"#/collection/coord\">View co-ord sets</a></div>\n    <div class=\"grid\" id=\"grid-other\"></div>\n  </section>\n  <section class=\"story wrap\">\n    <img src=\"images/about.jpg\" alt=\"A woman in a red dress sitting on a picnic blanket in a park\" loading=\"lazy\">\n    <div>\n      <span class=\"eyebrow\">About us</span>\n      <h2>Designed to be worn, remembered and loved</h2>\n      <p>Add your brand story here: when you started, who stitches your clothes, and what makes your fabrics and fits different.</p>\n      <a class=\"btn ghost\" href=\"#/about\">About us</a>\n    </div>\n  </section>\n  <section class=\"cats\" id=\"categories\">\n    <div class=\"wrap\">\n      <h2 style=\"font-size:36px;margin:0 0 28px\">Explore by Category</h2>\n      <div class=\"grid photo\" id=\"cat-grid\"></div>\n    </div>\n  </section>\n  <a class=\"banner\" href=\"#/collection/coord\"><img src=\"images/banner-chic-stories.jpg\" alt=\"A woman in a yellow printed top reading on a picnic blanket, with the words Chic stories\" loading=\"lazy\"></a>\n  <div class=\"values\"><div class=\"wrap grid\">\n    <div><b>Easy exchange</b><span>Size not right? Exchange it with us.</span></div>\n    <div><b>Free shipping</b><span>On every prepaid order, across India.</span></div>\n    <div><b>Careful stitching</b><span>Every piece is checked before it ships.</span></div>\n    <div><b>Support 10 to 7</b><span>Call or message us during shop hours.</span></div>\n  </div></div>\n  <section class=\"section wrap\" id=\"faq\">\n    <h2>Questions we get often</h2>\n    <div class=\"faq\">\n      <div><h3>What types of ethnic wear do you sell?</h3><p>Anarkali suit sets, kurta sets and co-ord sets, with new styles added regularly.</p></div>\n      <div><h3>When can I wear an anarkali suit?</h3><p>At festivals, weddings, family functions and any other traditional occasion.</p></div>\n      <div><h3>How do I choose my size?</h3><p>Pick the size on the product page. If it does not fit, you can exchange it.</p></div>\n      <div><h3>How do I pay?</h3><p>Pay online by UPI, card, netbanking or wallet. Shipping is free on all orders. We do not offer cash on delivery.</p></div>\n    </div>\n  </section>\n  <section class=\"news\">\n    <div class=\"wrap\">\n      <div><h2>Get first access to offers</h2><p>Join the newsletter for new arrivals and member discounts.</p></div>\n      <form id=\"news-form\"><label for=\"email\" style=\"position:absolute;left:-9999px\">Email address</label><input id=\"email\" type=\"email\" placeholder=\"Enter your email address\" required><button class=\"btn\" type=\"submit\">Subscribe</button></form>\n    </div>\n    <div class=\"wrap\"><p class=\"msg\" id=\"news-msg\" role=\"status\" style=\"margin-top:10px\"></p></div>\n  </section>\n</main>", run: function () {
 
 chrome("home");
 document.getElementById("grid-anarkali").innerHTML = inColl("anarkali").slice(0, 4).map(productCard).join("");
@@ -506,9 +518,9 @@ function render() {
       '<button class="linkbtn" data-rm="' + i + '" style="align-self:flex-start">Remove</button></div></div>';
   }).join("");
   main.innerHTML = stepsBar(1) + '<h1>Your cart</h1><div class="cart-layout"><div class="lines">' + lines + '</div>' +
-    '<aside class="summary"><h2>Order summary</h2><div class="sum-row"><span>Subtotal</span><span>' + rs(totalOf(items)) + '</span></div>' +
+    '<aside class="summary"><h2>Order summary</h2><div class="sum-row"><span>Subtotal</span><span>' + rs(grossOf(items)) + '</span></div>' + offerRow(items) +
     '<div class="sum-row"><span>Shipping</span><span>Free</span></div><div class="sum-row total"><span>Total</span><span>' + rs(totalOf(items)) + '</span></div>' +
-    '<a class="btn block" id="checkout" href="#/address">Checkout</a><a class="btn ghost block" href="#/home/loved">Continue shopping</a><p class="note">Taxes included.</p></aside></div>';
+    '<p class="note" style="margin:0 0 12px">New Year Sale: add 3 items and the lowest priced one is free.</p><a class="btn block" id="checkout" href="#/address">Checkout</a><a class="btn ghost block" href="#/home/loved">Continue shopping</a><p class="note">Taxes included.</p></aside></div>';
   document.getElementById("checkout").onclick = function () { Checkout.useCart(); };
   Array.prototype.forEach.call(main.querySelectorAll("[data-inc]"), function (b) { b.onclick = function () { var i = +b.dataset.inc; Cart.setQty(i, items[i].qty + 1); render(); }; });
   Array.prototype.forEach.call(main.querySelectorAll("[data-dec]"), function (b) { b.onclick = function () { var i = +b.dataset.dec; Cart.setQty(i, items[i].qty - 1); render(); }; });
@@ -561,7 +573,7 @@ if (!items.length || !a.name) {
     '<div class="box"><b>Deliver to</b><span>' + esc(a.name) + ', +91 ' + esc(a.phone) + '</span><span class="muted" style="font-size:14px">' + esc(addrLines(a)) + '</span><a href="#/address" style="text-decoration:underline;font-size:14px">Change</a></div>' +
     '<fieldset style="display:flex;flex-direction:column;gap:12px"><legend>Payment method</legend>' +
     '<label class="pay-opt"><input type="radio" name="m" value="online" checked><span><b>Pay online</b><span class="muted">UPI, cards, netbanking and wallets. Free shipping on prepaid orders.</span></span></label>' +
-    '<label class="pay-opt"><input type="radio" name="m" value="cod"><span><b>Cash on delivery</b><span class="muted">Pay when your order arrives.</span></span></label></fieldset>' +
+    '</fieldset>' +
     '<p class="msg err" id="msg" role="alert"></p>' +
     '<div style="display:flex;flex-wrap:wrap;gap:12px"><button class="btn" id="pay" type="button"></button><a class="btn ghost" href="#/address">Back</a></div>' +
     '<p class="note">Secure payments are handled by Razorpay. We never see your card or UPI details.</p></div>' + summaryHtml(items) + '</div>';
@@ -571,22 +583,21 @@ if (!items.length || !a.name) {
   Array.prototype.forEach.call(document.querySelectorAll('input[name="m"]'), function (r) { r.onchange = function () { method = r.value; msg.textContent = ""; label(); }; });
   function orderBase() {
     return { id: "TW-" + Date.now().toString(36).toUpperCase().slice(-6), items: items.map(function (it) { var p = byId(it.id); return { name: p.name, size: it.size, qty: it.qty, amount: p.price * it.qty }; }),
-      total: total, addr: a, date: new Date().toISOString() };
+      total: total, offer: offerOff(items), addr: a, date: new Date().toISOString() };
   }
   function done(o) { o.fromCart = !Array.isArray(store("rangoli_buynow_v1")) || !store("rangoli_buynow_v1").length; Checkout.setOrder(o); if (o.fromCart) Cart.clear(); Checkout.useCart(); location.href = "#/success"; }
   payBtn.onclick = function () {
     msg.textContent = "";
     var o = orderBase();
-    if (method === "cod") { o.payment = "Cash on delivery"; return done(o); }
-    if (!SITE.razorpayKeyId) { msg.textContent = "Online payment is not switched on yet. Please choose Cash on delivery, or try again later."; return; }
+    if (!SITE.razorpayKeyId) { msg.textContent = "Online payment is not available right now. Please try again later."; return; }
     payBtn.disabled = true; payBtn.textContent = "Opening payment...";
     var s = document.createElement("script"); s.src = "https://checkout.razorpay.com/v1/checkout.js";
     s.onerror = function () { payBtn.disabled = false; label(); msg.textContent = "Could not load the payment window. Check your internet and try again."; };
     s.onload = function () {
       var rz = new Razorpay({
-        key: SITE.razorpayKeyId, amount: total * 100, currency: "INR", name: SITE.name, description: "Order " + o.id,
+        key: SITE.razorpayKeyId, amount: Math.round(total * 100), currency: "INR", name: SITE.name, description: "Order " + o.id,
         prefill: { name: a.name, contact: a.phone, email: a.email || "" },
-        notes: { order: o.id, address: addrLines(a), items: o.items.map(function (i) { return i.name + " " + i.size + " x" + i.qty; }).join("; ") },
+        notes: { site: "taswara.in", offer: "New Year Buy2Get1", order: o.id, address: addrLines(a), items: o.items.map(function (i) { return i.name + " " + i.size + " x" + i.qty; }).join("; ") },
         theme: { color: "#3F5A2E" },
         handler: function (r) { o.payment = "Paid online"; o.paymentId = r.razorpay_payment_id; done(o); },
         modal: { ondismiss: function () { payBtn.disabled = false; label(); } }
@@ -608,7 +619,7 @@ if (!o) {
 } else {
   var rows = o.items.map(function (i) { return '<div class="sum-row"><span>' + esc(i.name) + '<br><span class="muted">Size ' + esc(i.size) + ' &middot; Qty ' + i.qty + '</span></span><span>' + rs(i.amount) + '</span></div>'; }).join("");
   main.innerHTML = stepsBar(4) + '<h1>Thank you, your order is placed</h1><p class="lead" style="max-width:60ch">Order number <b>' + esc(o.id) + '</b>. Please send the order details to us on WhatsApp so we can confirm and dispatch it.</p>' +
-    '<div class="cart-layout" style="margin-top:24px"><div class="form"><div class="box">' + rows + '<div class="sum-row total"><span>Total</span><span>' + rs(o.total) + '</span></div></div>' +
+    '<div class="cart-layout" style="margin-top:24px"><div class="form"><div class="box">' + rows + '' + (o.offer ? '<div class="sum-row" style="color:#2e7d32"><span>New Year offer (Buy 2 Get 1 Free)</span><span>-' + rs(o.offer) + '</span></div>' : '') + '<div class="sum-row total"><span>Total</span><span>' + rs(o.total) + '</span></div></div>' +
     '<div class="box"><dl class="kv2"><dt>Delivering to</dt><dd>' + esc(o.addr.name) + '<br>' + esc(addrLines(o.addr)) + '</dd><dt>Payment</dt><dd>' + esc(o.payment) + (o.paymentId ? '<br><span class="muted">' + esc(o.paymentId) + '</span>' : '') + '</dd><dt>Estimated delivery</dt><dd>4 to 6 days</dd></dl></div>' +
     '<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" target="_blank" rel="noopener" href="' + waLink(orderText(o)) + '">Send order on WhatsApp</a><a class="btn ghost" href="#/track">Track your order</a><a class="btn ghost" href="#/">Continue shopping</a></div></div></div>';
 }
@@ -637,7 +648,7 @@ document.getElementById("cform").addEventListener("submit", function (e) {
 });
 
   } },
-  "policies": { title: "Policies | Taswara", html: "<main class=\"wrap page\">\n  <h1>Policies</h1>\n  <p class=\"lead\" style=\"margin-top:12px\">Last updated: December 2026. Questions about any of these? Call or WhatsApp us on <span data-phone></span>, 10:00 AM to 7:00 PM.</p>\n  <div class=\"tabs\"><a href=\"#/policies/shipping\">Shipping</a><a href=\"#/policies/exchange\">Exchange</a><a href=\"#/policies/privacy\">Privacy</a><a href=\"#/policies/terms\">Terms</a></div>\n\n  <h2 id=\"shipping\">Shipping policy</h2>\n  <ul>\n    <li>We ship across India. Shipping is free on prepaid orders.</li>\n    <li>Orders are dispatched within 2 working days of confirmation. Sundays and public holidays are not counted.</li>\n    <li>Delivery usually takes 4 to 6 days after dispatch. Remote pin codes can take longer.</li>\n    <li>For cash on delivery orders, we may call or message you to confirm the order before dispatch.</li>\n    <li>You will get the courier name and tracking details on WhatsApp or SMS once your order is dispatched.</li>\n    <li>Please give a complete address and a working mobile number. If the courier cannot reach you after repeated attempts, the parcel may be returned to us.</li>\n    <li>If your parcel arrives damaged or opened, please record an unboxing video and contact us within 24 hours of delivery.</li>\n  </ul>\n\n  <h2 id=\"exchange\">Exchange policy</h2>\n  <ul>\n    <li>Not the right size? You can exchange it for another size, subject to stock.</li>\n    <li>Exchange requests must be made within 7 days of delivery. Call or WhatsApp us with your order number and photos of the product.</li>\n    <li>Items must be unworn, unwashed and unaltered, with all original tags and packing.</li>\n    <li>If we send the wrong item or the product has a defect, we will exchange it and bear the shipping cost.</li>\n    <li>For size exchanges, the return shipping cost is paid by the customer.</li>\n    <li>Items that are used, washed, altered or damaged after delivery cannot be exchanged.</li>\n    <li>Slight colour differences can happen because of screen settings and lighting. These are not counted as defects.</li>\n    <li>If the size or style you want is not available, we will tell you and discuss the next steps with you.</li>\n  </ul>\n\n  <h2 id=\"privacy\">Privacy policy</h2>\n  <ul>\n    <li>We collect your name, mobile number, email (if you give one) and delivery address, only to process and deliver your order and to contact you about it.</li>\n    <li>We share your name, address and phone number only with courier partners and, for online payments, with our payment provider Razorpay.</li>\n    <li>We never see or store your card, UPI or netbanking details. Online payments are handled by Razorpay.</li>\n    <li>Your cart and address are saved in your own browser so that you can check out faster. You can clear them by clearing your browser data.</li>\n    <li>We do not sell your information to anyone.</li>\n    <li>To ask us to correct or delete your information, call or WhatsApp us on <span data-phone></span>.</li>\n  </ul>\n\n  <h2 id=\"terms\">Terms of service</h2>\n  <ul>\n    <li>This website is run by <span data-biz></span>, <span data-addr></span>. By placing an order you agree to these terms.</li>\n    <li>All prices are in Indian rupees (Rs.) and include applicable taxes. We may change prices at any time, but the price shown when you place your order is the price you pay.</li>\n    <li>An order is confirmed when you receive the order number on screen. We may cancel an order if an item is out of stock or the price shown was a mistake, and we will refund any money you paid.</li>\n    <li>To cancel an order, contact us before it is dispatched. Orders that have been dispatched cannot be cancelled, but they can be exchanged as per our exchange policy.</li>\n    <li>Refunds for cancelled prepaid orders are made to the original payment method, usually within 5 to 7 working days.</li>\n    <li>Product photos are for reference. The actual colour can look slightly different on your screen.</li>\n    <li>All photos, text and designs on this website belong to <span data-brand></span> and may not be copied without permission.</li>\n    <li>These terms follow the laws of India. Any dispute is subject to the courts in Jaipur, Rajasthan.</li>\n  </ul>\n</main>", run: function () {
+  "policies": { title: "Policies | Taswara", html: "<main class=\"wrap page\">\n  <h1>Policies</h1>\n  <p class=\"lead\" style=\"margin-top:12px\">Last updated: December 2026. Questions about any of these? Call or WhatsApp us on <span data-phone></span>, 10:00 AM to 7:00 PM.</p>\n  <div class=\"tabs\"><a href=\"#/policies/shipping\">Shipping</a><a href=\"#/policies/exchange\">Exchange</a><a href=\"#/policies/privacy\">Privacy</a><a href=\"#/policies/terms\">Terms</a></div>\n\n  <h2 id=\"shipping\">Shipping policy</h2>\n  <ul>\n    <li>We ship across India. Shipping is free on prepaid orders.</li>\n    <li>Orders are dispatched within 2 working days of confirmation. Sundays and public holidays are not counted.</li>\n    <li>Delivery usually takes 4 to 6 days after dispatch. Remote pin codes can take longer.</li>\n        <li>You will get the courier name and tracking details on WhatsApp or SMS once your order is dispatched.</li>\n    <li>Please give a complete address and a working mobile number. If the courier cannot reach you after repeated attempts, the parcel may be returned to us.</li>\n    <li>If your parcel arrives damaged or opened, please record an unboxing video and contact us within 24 hours of delivery.</li>\n  </ul>\n\n  <h2 id=\"exchange\">Exchange policy</h2>\n  <ul>\n    <li>Not the right size? You can exchange it for another size, subject to stock.</li>\n    <li>Exchange requests must be made within 7 days of delivery. Call or WhatsApp us with your order number and photos of the product.</li>\n    <li>Items must be unworn, unwashed and unaltered, with all original tags and packing.</li>\n    <li>If we send the wrong item or the product has a defect, we will exchange it and bear the shipping cost.</li>\n    <li>For size exchanges, the return shipping cost is paid by the customer.</li>\n    <li>Items that are used, washed, altered or damaged after delivery cannot be exchanged.</li>\n    <li>Slight colour differences can happen because of screen settings and lighting. These are not counted as defects.</li>\n    <li>If the size or style you want is not available, we will tell you and discuss the next steps with you.</li>\n  </ul>\n\n  <h2 id=\"privacy\">Privacy policy</h2>\n  <ul>\n    <li>We collect your name, mobile number, email (if you give one) and delivery address, only to process and deliver your order and to contact you about it.</li>\n    <li>We share your name, address and phone number only with courier partners and, for online payments, with our payment provider Razorpay.</li>\n    <li>We never see or store your card, UPI or netbanking details. Online payments are handled by Razorpay.</li>\n    <li>Your cart and address are saved in your own browser so that you can check out faster. You can clear them by clearing your browser data.</li>\n    <li>We do not sell your information to anyone.</li>\n    <li>To ask us to correct or delete your information, call or WhatsApp us on <span data-phone></span>.</li>\n  </ul>\n\n  <h2 id=\"terms\">Terms of service</h2>\n  <ul>\n    <li>This website is run by <span data-biz></span>, <span data-addr></span>. By placing an order you agree to these terms.</li>\n    <li>All prices are in Indian rupees (Rs.) and include applicable taxes. We may change prices at any time, but the price shown when you place your order is the price you pay.</li>\n    <li>An order is confirmed when you receive the order number on screen. We may cancel an order if an item is out of stock or the price shown was a mistake, and we will refund any money you paid.</li>\n    <li>To cancel an order, contact us before it is dispatched. Orders that have been dispatched cannot be cancelled, but they can be exchanged as per our exchange policy.</li>\n    <li>Refunds for cancelled prepaid orders are made to the original payment method, usually within 5 to 7 working days.</li>\n    <li>Product photos are for reference. The actual colour can look slightly different on your screen.</li>\n    <li>All photos, text and designs on this website belong to <span data-brand></span> and may not be copied without permission.</li>\n    <li>These terms follow the laws of India. Any dispute is subject to the courts in Jaipur, Rajasthan.</li>\n  </ul>\n</main>", run: function () {
 
 chrome("policies");
 function fill(sel, v) { Array.prototype.forEach.call(document.querySelectorAll(sel), function (e) { e.textContent = v; }); }
